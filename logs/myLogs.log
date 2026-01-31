@@ -1,0 +1,12 @@
+2026-01-31 15:02:16.328 [main] INFO  T.UserModelTestsUsingExcel - -----------this is 1st test method --------------- 
+2026-01-31 15:02:16.328 [main] INFO  S.UserService - url:  https://petstore.swagger.io/v2/user/createWithList
+2026-01-31 15:02:19.987 [main] INFO  T.UserModelTestsUsingExcel - -----------this is 1st test method --------------- 
+2026-01-31 15:02:19.988 [main] INFO  S.UserService - url:  https://petstore.swagger.io/v2/user/createWithList
+2026-01-31 15:02:21.535 [main] INFO  T.UserModelTestsUsingExcel - -----------this is 1st test method --------------- 
+2026-01-31 15:02:21.535 [main] INFO  S.UserService - url:  https://petstore.swagger.io/v2/user/createWithList
+2026-01-31 15:23:13.824 [main] INFO  T.UserModelTestsUsingExcel - -----------this is 1st test method --------------- 
+2026-01-31 15:23:13.826 [main] INFO  S.UserService - url:  https://petstore.swagger.io/v2/user/createWithList
+2026-01-31 15:23:16.058 [main] INFO  T.UserModelTestsUsingExcel - -----------this is 1st test method --------------- 
+2026-01-31 15:23:16.058 [main] INFO  S.UserService - url:  https://petstore.swagger.io/v2/user/createWithList
+2026-01-31 15:23:17.294 [main] INFO  T.UserModelTestsUsingExcel - -----------this is 1st test method --------------- 
+2026-01-31 15:23:17.294 [main] INFO  S.UserService - url:  https://petstore.swagger.io/v2/user/createWithList

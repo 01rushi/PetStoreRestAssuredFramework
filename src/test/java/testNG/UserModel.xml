@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <listeners>
+        <listener class-name="utilities.ExtentListener"/>
+    </listeners>
+    <test verbose="2" preserve-order="true"
+          name="C:/Users/rushi/IdeaProjects/RestAssuredFramework/src/test/java/Test/UserModelTestsUsingExcel.java">
+        <classes>
+            <class name="Test.UserModelTestsUsingExcel">
+                <methods>
+                    <include name="testCreateUser"/>
+                    <include name="testGetUserDetails"/>
+                    <include name="testUpdateUser"/>
+                    <include name="testDeleteuser"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
+
